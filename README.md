@@ -1,4 +1,4 @@
-# 🎓 IoT School Bot - Bot Telegram Monitoring Anak
+# 🎓 Nino - Bot Telegram Monitoring Anak
 
 Bot Telegram untuk monitoring anak yang terintegrasi dengan alat IoT untuk deteksi jatuh dan notifikasi jemput.
 
@@ -55,7 +55,7 @@ iot-school-bot/
 
 ```bash
 git clone <repo-url>
-cd iot-school-bot
+cd bot-child-monitoring-v2
 ```
 
 ### 2. Install Dependencies
