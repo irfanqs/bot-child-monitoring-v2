@@ -157,13 +157,13 @@ async def name_input(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 
                 # Tampilkan mapping anak
                 if person.child:
-                    child_info = f"\n\n� Anak Anda:\n   • {person.child.name}"
+                    child_info = f"\n\n👶 Anak Anda:\n   • {person.child.name}"
                     if person.child.teacher:
                         child_info += f"\n   • Guru Kelas: {person.child.teacher.name}"
                 else:
                     child_info = "\n\n⚠️ Belum ada anak yang terhubung.\n   Hubungi admin untuk setup relasi."
                 
-                next_step = f"{child_info}\n\n📌 Gunakan /status untuk melihat informasi lengkap.\n📌 Gunakan /reset jika anda melakukan kesalahan registrasi.\n📌 Gunakan /help untuk melihat daftar perintah yang tersedia."
+                next_step = f"{child_info}\n\n📌 Langkah Selanjutnya:\n   • /track_jemput - Mulai tracking lokasi penjemputan\n   • /status - Cek informasi lengkap\n   • /help - Lihat daftar perintah\n   • /reset - Reset registrasi jika ada kesalahan"
             
         elif role == 'teacher':
             person = session.query(Teacher).filter_by(id=person_id).first()

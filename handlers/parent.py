@@ -115,7 +115,10 @@ async def connect_child(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"✅ Berhasil terhubung dengan anak!\n\n"
             f"Nama Anak: {child.name}\n"
             f"Telegram ID: {child_telegram_id}\n\n"
-            f"Selanjutnya, gunakan /register_device untuk mendaftarkan alat IoT."
+            f"📌 Langkah Selanjutnya:\n"
+            f"   • /register_device - Daftarkan alat IoT\n"
+            f"   • /track_jemput - Mulai tracking lokasi penjemputan\n"
+            f"   • /help - Lihat bantuan lengkap"
         )
         
         # Kirim notifikasi ke anak
@@ -226,7 +229,12 @@ async def receive_device_id(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"Anak: {parent.child.name}\n"
             f"Device ID: {device_id}\n"
             f"Device Name: {device.device_name}\n\n"
-            f"Alat IoT sekarang aktif dan akan mengirim notifikasi otomatis."
+            f"🎉 Registrasi Lengkap!\n\n"
+            f"📌 Perintah yang Tersedia:\n"
+            f"   • /track_jemput - Mulai tracking lokasi penjemputan\n"
+            f"   • /device_status - Cek status device\n"
+            f"   • /send_pickup - Kirim notifikasi jemput ke anak\n"
+            f"   • /help - Lihat daftar perintah lengkap"
         )
         
         # Kirim notifikasi ke anak jika punya telegram
